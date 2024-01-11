@@ -14,4 +14,4 @@ Verkko | NAT
 
 Käyttöjärjestelmä on Windows 10 pro 22H2. Asennusmedia löytyy Rasekon verkosta seuraavasta polusta: 
 
-`\\10.66.0.162\image` Kirjautuminen tehdään käyttäjätunnuksella ´fileread´ ja salasana ´Q2werty´
+`\\10.66.0.162\image` Kirjautuminen tehdään käyttäjätunnuksella ´fileread` ja salasana ´Q2werty`
