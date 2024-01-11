@@ -22,3 +22,6 @@ Virtuaalikoneen käyttäjäksi luodaan paikallinen käyttäjätunnus omalla nime
 
 Virtuaalikoneeseen asennettiin seuraavat sovellukset:
 
+| Sovellus | Käyttötarkoitus | Latausosoite |
+|---|---|---|
+ShareX | Kuvaruutukaappaus ja kuvien editointi | `https://getsharex.com/downloads`
