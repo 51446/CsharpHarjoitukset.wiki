@@ -25,3 +25,7 @@ Virtuaalikoneeseen asennettiin seuraavat sovellukset:
 | Sovellus | Käyttötarkoitus | Latausosoite |
 |---|---|---|
 ShareX | Kuvaruutukaappaus ja kuvien editointi | `https://getsharex.com/downloads`
+Draw.io Desktop | Kaavioiden piirto-ohjelma | `https://draw-io.en.softonic.com/`
+Github Desktop | Työpöytäsovellus versiohallintaan | `https://desktop.github.com/`
+Visual Studio Code | Koodieditori | `https://code.visualstudio.com/download`
+Git | Versionhallintaohjelma | `https://git-scm.com/download/win`
